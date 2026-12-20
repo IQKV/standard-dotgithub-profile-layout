@@ -57,7 +57,7 @@ This project is licensed under the Apache License. See the [LICENSE](LICENSE) fi
 ### **Package Management**
 
 - **pnpm** - Package manager with `pnpm-lock.yaml`
-- **Node.js** - Engine requirement `>=22.13.0`
+- **Node.js** - Engine requirement `>=24`
 
 ### **Development Scripts**
 
